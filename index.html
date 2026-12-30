@@ -435,7 +435,7 @@ ipconfig /renew</pre>
       is enabled for the network. Enabling it makes DNS activity and filtering reports
       available in the dashboard. That setting should not be described as proof that Cisco
       keeps no operational records; review the
-      <a href="https://www.opendns.com/consumer-terms/">OpenDNS Home terms</a> and provide
+      <a href="https://www.opendns.com/consumer-terms/" rel="noopener noreferrer">OpenDNS Home terms</a> and provide
       notice to household users before enabling activity reporting.
     </p>
 
@@ -678,7 +678,7 @@ rm -f basic-install.sh</pre>
       query database or guarantee that the dashboard stores no history. Configure
       <code>database.maxDBdays</code> and Pi-hole's privacy level separately;
       <code>maxDBdays = 0</code> disables long-term database retention. See the
-      <a href="https://docs.pi-hole.net/ftldns/configfile/">Pi-hole FTL configuration reference</a>.
+      <a href="https://docs.pi-hole.net/ftldns/configfile/" rel="noopener noreferrer">Pi-hole FTL configuration reference</a>.
     </div>
 
     <h3>Set a custom admin password</h3>
@@ -728,7 +728,9 @@ sudo pihole setpassword</pre>
     <div class="tip">
       HaGeZi identifies Multi PRO as a balanced recommendation. More aggressive lists can
       increase false positives, so start with one curated list, keep an allowlist, and review
-      upstream changes before updating Gravity.
+      upstream changes before updating Gravity. Because <code>@latest</code> tracks upstream updates
+      automatically, networks that require immutable updates can pin a specific release tag or commit
+      SHA URL instead.
     </div>
   </section>
 
